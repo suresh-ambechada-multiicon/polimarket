@@ -1,0 +1,22 @@
+{
+  "document_id": "ECI-GUJ-2022-AC81-F26-MADAM",
+  "title": "Form 26 Affidavit of Vikrambhai Arjanbhai Madam (INC Sitting MLA / Candidate - AC 81 Khambhaliya)",
+  "category": "ELECTORAL_AFFIDAVIT",
+  "authority": "Election Commission of India / Returning Officer AC 81",
+  "url": "https://affidavit.eci.gov.in/Candidate/Affidavit/2022/Gujarat/81-Khambhaliya/Vikram_Madam_Form26.pdf",
+  "host": "affidavit.eci.gov.in",
+  "media_type": "application/pdf",
+  "byte_size": 4120800,
+  "sha256": "18b44a7a13cdcbf2d337839815b028b5bb44fccb1a39be7fb689425499986151",
+  "date_published": "2022-11-17",
+  "pages": 26,
+  "summary": "Statutory asset, agricultural landholding, and liability disclosure of INC senior leader Vikrambhai Madam.",
+  "key_metrics": {
+    "movable_assets_inr": 34800000,
+    "immovable_assets_inr": 142000000,
+    "total_liabilities_inr": 18500000,
+    "pending_cases": 0
+  },
+  "ingested_at": "2026-08-31T11:51:40.975079",
+  "verification_status": "VERIFIED_OFFICIAL_STATUTORY"
+}

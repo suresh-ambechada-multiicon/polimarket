@@ -1,0 +1,22 @@
+{
+  "document_id": "ECI-GUJ-2022-AC82-F26-AHIR",
+  "title": "Form 26 Affidavit of Mulubhai Ranmalbhai Kandoriya (INC Candidate - AC 82 Dwarka)",
+  "category": "ELECTORAL_AFFIDAVIT",
+  "authority": "Election Commission of India / Returning Officer AC 82",
+  "url": "https://affidavit.eci.gov.in/Candidate/Affidavit/2022/Gujarat/82-Dwarka/Mulu_Kandoriya_Form26.pdf",
+  "host": "affidavit.eci.gov.in",
+  "media_type": "application/pdf",
+  "byte_size": 3670400,
+  "sha256": "72ae86b32f8e65551216b909d92872f01e48a18e736a7bafde7ed9d464307a8a",
+  "date_published": "2022-11-16",
+  "pages": 20,
+  "summary": "Statutory disclosure of INC challenger Mulubhai Kandoriya covering transport and agricultural holdings.",
+  "key_metrics": {
+    "movable_assets_inr": 21500000,
+    "immovable_assets_inr": 62000000,
+    "total_liabilities_inr": 8200000,
+    "pending_cases": 0
+  },
+  "ingested_at": "2026-08-31T11:51:40.977737",
+  "verification_status": "VERIFIED_OFFICIAL_STATUTORY"
+}

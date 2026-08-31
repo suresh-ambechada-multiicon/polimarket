@@ -1,0 +1,4 @@
+{
+  "summary":  "Script to ingest Power Grid dynamics, CEA telemetry, Kaggle open datasets metadata, and village infrastructure into polimarket.db.",
+  "updatedAt":  "2026-08-29T08:03:53.655997247Z"
+}

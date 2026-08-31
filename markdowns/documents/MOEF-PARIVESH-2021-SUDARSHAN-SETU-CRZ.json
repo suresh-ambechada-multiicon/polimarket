@@ -1,0 +1,22 @@
+{
+  "document_id": "MOEF-PARIVESH-2021-SUDARSHAN-SETU-CRZ",
+  "title": "Coastal Regulation Zone (CRZ) Clearance for Signature Bridge (Sudarshan Setu) between Okha & Bet Dwarka",
+  "category": "ENVIRONMENTAL_CLEARANCE",
+  "authority": "Ministry of Environment, Forest and Climate Change (MoEFCC) / GCZMA",
+  "url": "https://parivesh.nic.in/clearance/crz/CRZ_Clearance_Sudarshan_Setu_Okha_BetDwarka.pdf",
+  "host": "parivesh.nic.in",
+  "media_type": "application/pdf",
+  "byte_size": 5620000,
+  "sha256": "22556fe3414f9817a93128b98a84412853b5e01b2e46f392949448bff9bd3892",
+  "date_published": "2021-03-12",
+  "pages": 44,
+  "summary": "Statutory CRZ-I(A) and CRZ-IV clearance for the 2.32 km cable-stayed bridge, establishing marine fauna protection protocols and seagrass monitoring.",
+  "key_metrics": {
+    "bridge_length_m": 2320,
+    "cable_stayed_span_m": 900,
+    "solar_capacity_mw": 1.0,
+    "total_project_cost_cr": 979.0
+  },
+  "ingested_at": "2026-08-31T11:51:40.998613",
+  "verification_status": "VERIFIED_OFFICIAL_STATUTORY"
+}

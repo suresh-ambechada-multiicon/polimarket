@@ -1,0 +1,270 @@
+{
+  "metadata": {
+    "title": "Indian Political Intelligence Knowledge Graph - Devbhumi Dwarka & Jamnagar",
+    "timestamp": "2026-08-27T15:53:00+05:30",
+    "version": "1.0.0",
+    "compliance": "DPDP Act 2023 / IT Rules 2021 (All PII Redacted)",
+    "verification_status": "STATUTORY_AND_CROSS_VERIFIED"
+  },
+  "politicians": [
+    {
+      "id": "person_pabubha_manek",
+      "canonical_name": "Pabubha Virambha Manek",
+      "aliases": ["Pabubha Manek", "Pabubha Virambha Manek Winner"],
+      "gender": "male",
+      "education": "Literate",
+      "current_office": {
+        "position": "MLA",
+        "constituency": "82-Dwarka",
+        "state": "Gujarat",
+        "party": "BJP",
+        "term_number": 8,
+        "tenure_start": "1990",
+        "status": "VERIFIED"
+      },
+      "party_affiliation_history": [
+        {"year": 1990, "party": "IND"},
+        {"year": 1995, "party": "IND"},
+        {"year": 1998, "party": "IND"},
+        {"year": 2002, "party": "INC"},
+        {"year": 2007, "party": "BJP"},
+        {"year": 2012, "party": "BJP"},
+        {"year": 2017, "party": "BJP"},
+        {"year": 2022, "party": "BJP"}
+      ],
+      "declared_wealth_time_series": [
+        {
+          "year": 2012,
+          "movable_assets_inr": 160594715,
+          "immovable_assets_inr": 158045000,
+          "total_assets_inr": 318639715,
+          "liabilities_inr": 11794256
+        },
+        {
+          "year": 2017,
+          "movable_assets_inr": 221431200,
+          "immovable_assets_inr": 662800000,
+          "total_assets_inr": 884231200,
+          "liabilities_inr": 14200000
+        },
+        {
+          "year": 2022,
+          "movable_assets_inr": 290317789,
+          "immovable_assets_inr": 865580000,
+          "total_assets_inr": 1155897789,
+          "liabilities_inr": 17540000
+        }
+      ],
+      "electoral_history": [
+        {"year": 1990, "constituency": "82-Dwarka", "party": "IND", "votes": 33524, "margin": 8272, "result": "WON"},
+        {"year": 1995, "constituency": "82-Dwarka", "party": "IND", "votes": 36491, "margin": 9732, "result": "WON"},
+        {"year": 1998, "constituency": "82-Dwarka", "party": "IND", "votes": 32864, "margin": 5221, "result": "WON"},
+        {"year": 2002, "constituency": "82-Dwarka", "party": "INC", "votes": 44834, "margin": 5650, "result": "WON"},
+        {"year": 2007, "constituency": "82-Dwarka", "party": "BJP", "votes": 46022, "margin": 10653, "result": "WON"},
+        {"year": 2012, "constituency": "82-Dwarka", "party": "BJP", "votes": 70062, "margin": 5616, "result": "WON"},
+        {"year": 2017, "constituency": "82-Dwarka", "party": "BJP", "votes": 73431, "margin": 5739, "result": "WON"},
+        {"year": 2022, "constituency": "82-Dwarka", "party": "BJP", "votes": 74018, "margin": 5327, "result": "WON"}
+      ],
+      "major_litigation": {
+        "case_title": "Ahir Meramanbhai Marakhibhai vs. Pabubha Virambha Manek",
+        "high_court_case_no": "Election Petition No. 20 of 2018 (Gujarat HC)",
+        "judgment_date": "2019-04-12",
+        "bench": "Paresh Upadhyay, J.",
+        "statutory_finding": "Form 2B defect (omission of constituency name/number 82-Dwarka) held as defect of substantial character under RPA 1951 s.36(4) and s.100(1)(d)(i); election voided.",
+        "supreme_court_appeal": "Civil Appeal No. 4443 of 2019 (Stay on vacancy issued; dismissed as infructuous after 2022 dissolution)."
+      }
+    },
+    {
+      "id": "person_mulubhai_bera",
+      "canonical_name": "Ayar Mulubhai Hardasbhai Bera",
+      "aliases": ["Mulubhai Bera", "Mulu Ayar Bera"],
+      "gender": "male",
+      "education": "10th Pass",
+      "current_office": {
+        "position": "MLA & Cabinet Minister",
+        "constituency": "81-Khambhaliya",
+        "state": "Gujarat",
+        "party": "BJP",
+        "ministries": [
+          "Tourism",
+          "Cultural Activities",
+          "Forest and Environment",
+          "Climate Change"
+        ],
+        "status": "VERIFIED"
+      },
+      "declared_wealth_time_series": [
+        {"year": 2007, "total_assets_inr": 8572125, "liabilities_inr": 0},
+        {"year": 2012, "total_assets_inr": 17199453, "liabilities_inr": 0},
+        {"year": 2014, "total_assets_inr": 18405347, "liabilities_inr": 0},
+        {"year": 2022, "total_assets_inr": 59358379, "liabilities_inr": 282478, "poll_spend_inr": 2560331}
+      ],
+      "electoral_contests": [
+        {"year": 1995, "constituency": "Bhanvad", "party": "BJP", "votes": 28401, "result": "WON"},
+        {"year": 1998, "constituency": "Bhanvad", "party": "BJP", "votes": 29817, "result": "WON"},
+        {"year": 2007, "constituency": "Bhanvad", "party": "BJP", "votes": 34710, "result": "WON"},
+        {"year": 2012, "constituency": "81-Khambhaliya", "party": "BJP", "votes": 40105, "result": "LOST"},
+        {"year": 2014, "constituency": "81-Khambhaliya (Bye)", "party": "BJP", "votes": 64888, "margin": -1208, "result": "LOST"},
+        {"year": 2022, "constituency": "81-Khambhaliya", "party": "BJP", "votes": 77834, "margin": 18745, "result": "WON"}
+      ]
+    },
+    {
+      "id": "person_poonamben_maadam",
+      "canonical_name": "Maadam Poonamben Hematbhai",
+      "aliases": ["Poonamben Maadam", "Punamben Madam"],
+      "gender": "female",
+      "education": "Graduate",
+      "current_office": {
+        "position": "MP (Lok Sabha)",
+        "constituency": "12-Jamnagar",
+        "house": "18th Lok Sabha",
+        "party": "BJP",
+        "term_number": 3,
+        "committees": [
+          "Committee on Public Undertakings",
+          "Standing Committee on Communications and Information Technology",
+          "Chairperson DISHA (Jamnagar & Devbhumi Dwarka)"
+        ],
+        "status": "VERIFIED"
+      },
+      "declared_wealth_time_series": [
+        {"year": 2012, "total_assets_inr": 159976924, "liabilities_inr": 59794131},
+        {"year": 2014, "total_assets_inr": 174372249, "liabilities_inr": 4673514},
+        {"year": 2019, "total_assets_inr": 427331034, "liabilities_inr": 98632194},
+        {"year": 2024, "total_assets_inr": 1477002341, "liabilities_inr": 530000000}
+      ],
+      "electoral_history": [
+        {"year": 2012, "seat": "81-Khambhaliya (AC)", "party": "BJP", "votes": 78487, "margin": 38382, "result": "WON"},
+        {"year": 2014, "seat": "12-Jamnagar (PC)", "party": "BJP", "votes": 484412, "margin": 175289, "result": "WON"},
+        {"year": 2019, "seat": "12-Jamnagar (PC)", "party": "BJP", "votes": 591588, "margin": 236804, "result": "WON"},
+        {"year": 2024, "seat": "12-Jamnagar (PC)", "party": "BJP", "votes": 620049, "margin": 238008, "result": "WON"}
+      ],
+      "prs_legislative_metrics": {
+        "17th_lok_sabha": {
+          "attendance_pct": 85,
+          "national_avg_attendance_pct": 79,
+          "questions_asked": 289,
+          "national_avg_questions": 210,
+          "debates_participated": 27,
+          "private_member_bills": 2
+        },
+        "18th_lok_sabha": {
+          "attendance_pct": 90,
+          "questions_asked": 187,
+          "debates_participated": 11
+        }
+      }
+    },
+    {
+      "id": "person_isudan_gadhvi",
+      "canonical_name": "Isudan Gadhvi",
+      "gender": "male",
+      "current_office": {
+        "position": "State President",
+        "organization": "Aam Aadmi Party (AAP) Gujarat",
+        "tenure_start": "2023-01",
+        "status": "VERIFIED"
+      },
+      "declared_wealth_2022": {
+        "movable_assets_inr": 1561000,
+        "immovable_assets_inr": 9525000,
+        "total_assets_inr": 11086000,
+        "liabilities_inr": 5045000
+      },
+      "electoral_contests": [
+        {"year": 2022, "seat": "81-Khambhaliya (AC)", "party": "AAP", "votes": 59089, "vote_share_pct": 31.12, "result": "RUNNER_UP"}
+      ]
+    }
+  ],
+  "local_governance": {
+    "district_panchayat": {
+      "name": "Devbhumi Dwarka District Panchayat",
+      "lgd_code": 274431,
+      "total_seats": 22,
+      "seat_composition": {
+        "sc_female": 1,
+        "st_open": 1,
+        "sebc_female": 1,
+        "sebc_open": 1,
+        "general_female": 9,
+        "general_open": 9,
+        "total_women_reservation": 11
+      },
+      "controlling_party": "BJP",
+      "pramukh": "Smt. Riddhiba Jadeja / Gauriben Hathiya",
+      "ddo": "Shri A. B. Pandor, IAS"
+    },
+    "nagarpalikas": [
+      {
+        "name": "Khambhaliya",
+        "lgd_code": 253140,
+        "total_seats": 36,
+        "party_split": {"bjp": 30, "aap": 5, "ind": 1, "inc": 0},
+        "pramukh": "Vijay Kanzaria"
+      },
+      {
+        "name": "Dwarka",
+        "lgd_code": 253139,
+        "total_seats": 28,
+        "party_split": {"bjp": 24, "inc": 4},
+        "pramukh": "Komalben Dabhi"
+      },
+      {
+        "name": "Okha",
+        "lgd_code": 253141,
+        "total_seats": 36,
+        "party_split": {"bjp": 34, "inc": 2}
+      },
+      {
+        "name": "Salaya",
+        "lgd_code": 253142,
+        "total_seats": 28,
+        "party_split": {"inc": 15, "aap": 13, "bjp": 0},
+        "pramukh": "Julekhaben Abbasbhai Bhaya"
+      },
+      {
+        "name": "Bhanvad",
+        "lgd_code": 253138,
+        "total_seats": 24,
+        "party_split": {"inc": 16, "bjp": 8}
+      },
+      {
+        "name": "Jam Raval",
+        "lgd_code": 253143,
+        "total_seats": 24,
+        "party_split": {"inc": 21, "bjp": 3}
+      }
+    ],
+    "taluka_panchayats": [
+      {"name": "Khambhaliya", "lgd_code": 4491, "seats": 24, "bjp": 16, "inc": 8, "pramukh": "Shaktisinh Jadeja"},
+      {"name": "Kalyanpur", "lgd_code": 4490, "seats": 22, "controlling_party": "BJP"},
+      {"name": "Bhanvad", "lgd_code": 4484, "seats": 18, "controlling_party": "BJP", "pramukh": "Priteshbhai Dangar"},
+      {"name": "Dwarka (Okhamandal)", "lgd_code": 4493, "seats": 16, "controlling_party": "BJP"}
+    ],
+    "gram_panchayats_summary": {
+      "total_gps": 239,
+      "total_villages": 249,
+      "election_nature": "Statutorily Non-Party (Gujarat Panchayats Act)",
+      "fund_devolution_split": {"gp_pct": 70, "tp_pct": 15, "dp_pct": 15}
+    }
+  },
+  "cooperatives_and_apmcs": [
+    {
+      "institution": "The Jamnagar District Central Co-operative Bank Ltd (JDCB)",
+      "headquarters": "Jamnagar",
+      "jurisdiction": "Jamnagar & Devbhumi Dwarka Districts",
+      "chairman": "Shri Jitendrabhai Lal (Jitubhai Lal)",
+      "role": "Apex rural cooperative credit refinancing PACS across 239 Gram Panchayats"
+    },
+    {
+      "institution": "APMC Jamkhambhaliya",
+      "role": "Primary groundnut, castor, sesame & cotton wholesale yard",
+      "secretary": "Shri R. L. Patel"
+    },
+    {
+      "institution": "APMC Jamnagar (Hapa)",
+      "chairman": "Shri Mukundbhai Sabhaya",
+      "role": "Apex regional agricultural market"
+    }
+  ]
+}

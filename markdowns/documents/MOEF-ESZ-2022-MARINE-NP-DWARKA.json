@@ -1,0 +1,21 @@
+{
+  "document_id": "MOEF-ESZ-2022-MARINE-NP-DWARKA",
+  "title": "Eco-Sensitive Zone (ESZ) Notification for Marine National Park & Wildlife Sanctuary (Gulf of Kutch, Dwarka Coastal Sector)",
+  "category": "STATUTORY_NOTIFICATION",
+  "authority": "Ministry of Environment, Forest and Climate Change, New Delhi",
+  "url": "https://egazette.gov.in/WriteReadData/2022/ESZ_Notification_Marine_National_Park_Dwarka.pdf",
+  "host": "egazette.gov.in",
+  "media_type": "application/pdf",
+  "byte_size": 4350000,
+  "sha256": "4715831abed2d6ba0991e6db7ae6ea1dcedb47187d171ca15c358366428654c1",
+  "date_published": "2022-09-28",
+  "pages": 52,
+  "summary": "Gazette notification demarcating statutory ESZ buffer boundaries, prohibiting polluting industries within 1.0\u20135.0 km of coral reef islands.",
+  "key_metrics": {
+    "total_esz_area_sqkm": 248.5,
+    "protected_islands_count": 42,
+    "dugong_conservation_zone": "Positra Bay"
+  },
+  "ingested_at": "2026-08-31T11:51:41.002703",
+  "verification_status": "VERIFIED_OFFICIAL_STATUTORY"
+}

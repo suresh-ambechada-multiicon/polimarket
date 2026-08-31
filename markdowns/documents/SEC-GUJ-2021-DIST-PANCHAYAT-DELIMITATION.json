@@ -1,0 +1,22 @@
+{
+  "document_id": "SEC-GUJ-2021-DIST-PANCHAYAT-DELIMITATION",
+  "title": "Delimitation & Electoral Ward Notification for Devbhumi Dwarka District Panchayat (22 Electoral Constituencies)",
+  "category": "PANCHAYAT_GAZETTE",
+  "authority": "State Election Commission, Gujarat",
+  "url": "https://sec.gujarat.gov.in/notifications/2021/Devbhumi_Dwarka_DP_Ward_Delimitation.pdf",
+  "host": "sec.gujarat.gov.in",
+  "media_type": "application/pdf",
+  "byte_size": 3120000,
+  "sha256": "558b921f1d74e8276e5924f56010cb8e77fdb255a3a7571c47a890f16af8addc",
+  "date_published": "2021-01-15",
+  "pages": 32,
+  "summary": "Delimitation map, population boundaries, and statutory reservation roster (50% Women, 27% OBC, 7% SC) for 22 District Panchayat seats.",
+  "key_metrics": {
+    "total_electoral_seats": 22,
+    "women_reserved_seats": 11,
+    "obc_reserved_seats": 6,
+    "sc_reserved_seats": 2
+  },
+  "ingested_at": "2026-08-31T11:51:41.005909",
+  "verification_status": "VERIFIED_OFFICIAL_STATUTORY"
+}

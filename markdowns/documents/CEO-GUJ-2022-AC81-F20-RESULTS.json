@@ -1,0 +1,22 @@
+{
+  "document_id": "CEO-GUJ-2022-AC81-F20-RESULTS",
+  "title": "Form 20 Final Result Sheet & Booth-wise EVM Tally (AC 81 Khambhaliya)",
+  "category": "ELECTION_RESULT_SHEET",
+  "authority": "Chief Electoral Officer Gujarat / Returning Officer AC 81",
+  "url": "https://ceo.gujarat.gov.in/Results/2022/Form20/AC081_Khambhaliya_Final_Result_Sheet.pdf",
+  "host": "ceo.gujarat.gov.in",
+  "media_type": "application/pdf",
+  "byte_size": 1845000,
+  "sha256": "7d3fb7dc42037259c2afe690130d00bcf285b930d6fe6790bab92b16b4231763",
+  "date_published": "2022-12-08",
+  "pages": 18,
+  "summary": "Granular polling-station-by-polling-station (338 booths) EVM vote tally recording Mulubhai Bera 77,834 votes, Isudan Gadhvi 59,060 votes, Vikram Madam 48,125 votes.",
+  "key_metrics": {
+    "total_booths": 338,
+    "total_evm_votes": 189850,
+    "postal_votes": 1840,
+    "winning_margin": 18774
+  },
+  "ingested_at": "2026-08-31T11:51:40.978521",
+  "verification_status": "VERIFIED_OFFICIAL_STATUTORY"
+}

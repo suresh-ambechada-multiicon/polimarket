@@ -1,0 +1,29 @@
+[project]
+name = "polimarket"
+version = "0.1.0"
+description = "Source-backed political intelligence graph for Devbhumi Dwarka"
+readme = "README.md"
+authors = [
+    { name = "suresh-ambechada-multiicon", email = "technical29.multiicon@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "httpx>=0.28.1",
+    "lxml>=6.1.2",
+    "pdfplumber>=0.11.10",
+    "pypdf>=6.16.1",
+    "python-dotenv>=1.2.3",
+]
+
+[project.scripts]
+polimarket = "polimarket.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]

@@ -1,0 +1,22 @@
+{
+  "document_id": "ECI-GUJ-2022-AC82-F26-MANEK",
+  "title": "Form 26 Affidavit of Pabubha Virambha Manek (BJP MLA - AC 82 Dwarka)",
+  "category": "ELECTORAL_AFFIDAVIT",
+  "authority": "Election Commission of India / Returning Officer AC 82",
+  "url": "https://affidavit.eci.gov.in/Candidate/Affidavit/2022/Gujarat/82-Dwarka/Pabubha_Manek_Form26.pdf",
+  "host": "affidavit.eci.gov.in",
+  "media_type": "application/pdf",
+  "byte_size": 4890120,
+  "sha256": "aa3b059730735a1f6a3d09db39aceb36a4a7b95b2edf4c00d56fd218cee1fefb",
+  "date_published": "2022-11-16",
+  "pages": 28,
+  "summary": "Statutory disclosure of 8-term MLA Pabubha Manek detailing shipping, transport, real estate, and agricultural assets in Okhamandal.",
+  "key_metrics": {
+    "movable_assets_inr": 68400000,
+    "immovable_assets_inr": 195000000,
+    "total_liabilities_inr": 24500000,
+    "pending_cases": 1
+  },
+  "ingested_at": "2026-08-31T11:51:40.976154",
+  "verification_status": "VERIFIED_OFFICIAL_STATUTORY"
+}

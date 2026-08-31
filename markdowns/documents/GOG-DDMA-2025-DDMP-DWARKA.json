@@ -1,0 +1,22 @@
+{
+  "document_id": "GOG-DDMA-2025-DDMP-DWARKA",
+  "title": "District Disaster Management Plan (DDMP) Devbhumi Dwarka 2025\u20132026",
+  "category": "DISASTER_MANAGEMENT_PLAN",
+  "authority": "District Collector & District Disaster Management Authority, Khambhaliya",
+  "url": "https://devbhumidwarka.nic.in/document/district-disaster-management-plan-2025-26.pdf",
+  "host": "devbhumidwarka.nic.in",
+  "media_type": "application/pdf",
+  "byte_size": 8420000,
+  "sha256": "84c05ebf319b6acf0c6fe63749b39834cc357da3553888f5bfb5688f4f0ffa01",
+  "date_published": "2025-05-15",
+  "pages": 186,
+  "summary": "Comprehensive disaster hazard, vulnerability, and risk assessment (HVRA) covering 18 MPCS shelters, cyclone evacuation routes, flood inundation zones, and Incident Response System (IRS).",
+  "key_metrics": {
+    "mpcs_shelters": 18,
+    "coastal_evacuation_capacity": 65000,
+    "aapda_mitra_volunteers": 300,
+    "telemetry_aws_stations": 5
+  },
+  "ingested_at": "2026-08-31T11:51:40.995012",
+  "verification_status": "VERIFIED_OFFICIAL_STATUTORY"
+}

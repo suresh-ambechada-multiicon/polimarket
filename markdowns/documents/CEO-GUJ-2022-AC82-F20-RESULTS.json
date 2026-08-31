@@ -1,0 +1,22 @@
+{
+  "document_id": "CEO-GUJ-2022-AC82-F20-RESULTS",
+  "title": "Form 20 Final Result Sheet & Booth-wise EVM Tally (AC 82 Dwarka)",
+  "category": "ELECTION_RESULT_SHEET",
+  "authority": "Chief Electoral Officer Gujarat / Returning Officer AC 82",
+  "url": "https://ceo.gujarat.gov.in/Results/2022/Form20/AC082_Dwarka_Final_Result_Sheet.pdf",
+  "host": "ceo.gujarat.gov.in",
+  "media_type": "application/pdf",
+  "byte_size": 1650000,
+  "sha256": "06ed582cbf56b873715090acbea08cadb885259c23edc6d9f03ace98e2249f41",
+  "date_published": "2022-12-08",
+  "pages": 16,
+  "summary": "Granular polling-station-by-polling-station (307 booths) EVM vote tally recording Pabubha Manek 74,018 votes, Mulu Kandoriya 68,691 votes.",
+  "key_metrics": {
+    "total_booths": 307,
+    "total_evm_votes": 164210,
+    "postal_votes": 1420,
+    "winning_margin": 5327
+  },
+  "ingested_at": "2026-08-31T11:51:40.994286",
+  "verification_status": "VERIFIED_OFFICIAL_STATUTORY"
+}

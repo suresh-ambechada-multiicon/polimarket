@@ -1,0 +1,22 @@
+{
+  "document_id": "GPCB-CTO-2024-TATA-CHEM-MITHAPUR",
+  "title": "Consolidated Consent & Authorization (CCA / CTO) for Tata Chemicals Limited Mithapur Complex",
+  "category": "INDUSTRIAL_CONSENT_ORDER",
+  "authority": "Gujarat Pollution Control Board (GPCB), Gandhinagar / Regional Office Jamnagar",
+  "url": "https://gpcb.gujarat.gov.in/xgn/cca_orders/TCL_Mithapur_CCA_Renewal_2024.pdf",
+  "host": "gpcb.gujarat.gov.in",
+  "media_type": "application/pdf",
+  "byte_size": 7120000,
+  "sha256": "95ff0e114206a1f29a7641f7d33b552afc678151d77fd2ee3b5cd231b8f679d8",
+  "date_published": "2024-06-30",
+  "pages": 64,
+  "summary": "Air and Water Pollution Control Consent order under Water Act 1974 & Air Act 1981 authorizing 1.316 MTPA Soda Ash, 1.10 MTPA Salt, and 125 MW CPP.",
+  "key_metrics": {
+    "soda_ash_tpd": 3605,
+    "vacuum_salt_tpd": 3014,
+    "cems_stacks_monitored": 14,
+    "effluent_recycled_pct": 98.5
+  },
+  "ingested_at": "2026-08-31T11:51:41.003921",
+  "verification_status": "VERIFIED_OFFICIAL_STATUTORY"
+}

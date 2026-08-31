@@ -1,0 +1,22 @@
+{
+  "document_id": "GOG-DES-2025-DIST-STAT-DWARKA",
+  "title": "District Statistical Abstract & Socio-Economic Review of Devbhumi Dwarka (2024\u20132025)",
+  "category": "STATISTICAL_ABSTRACT",
+  "authority": "Directorate of Economics and Statistics, Government of Gujarat",
+  "url": "https://des.gujarat.gov.in/publication/District_Statistical_Abstract_Devbhumi_Dwarka_2025.pdf",
+  "host": "des.gujarat.gov.in",
+  "media_type": "application/pdf",
+  "byte_size": 12450000,
+  "sha256": "497ed0e57cd6cde5c29956faa3af7c1120ab6dd0c1641a139e8e34149039e890",
+  "date_published": "2025-08-20",
+  "pages": 240,
+  "summary": "Official socio-economic, agricultural, industrial, banking, demographic, and infrastructure statistical handbook across 4 talukas.",
+  "key_metrics": {
+    "gross_district_domestic_product_cr": 24850.0,
+    "per_capita_income_inr": 278500,
+    "net_sown_area_ha": 218400,
+    "commercial_bank_branches": 72
+  },
+  "ingested_at": "2026-08-31T11:51:40.997639",
+  "verification_status": "VERIFIED_OFFICIAL_STATUTORY"
+}

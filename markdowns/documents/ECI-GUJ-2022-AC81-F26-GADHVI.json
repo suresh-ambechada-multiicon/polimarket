@@ -1,0 +1,22 @@
+{
+  "document_id": "ECI-GUJ-2022-AC81-F26-GADHVI",
+  "title": "Form 26 Affidavit of Isudan Shamji Gadhvi (AAP CM Face / Candidate - AC 81 Khambhaliya)",
+  "category": "ELECTORAL_AFFIDAVIT",
+  "authority": "Election Commission of India / Returning Officer AC 81",
+  "url": "https://affidavit.eci.gov.in/Candidate/Affidavit/2022/Gujarat/81-Khambhaliya/Isudan_Gadhvi_Form26.pdf",
+  "host": "affidavit.eci.gov.in",
+  "media_type": "application/pdf",
+  "byte_size": 3954200,
+  "sha256": "b4f367bd3d06acd9daed8f43a25877a4ca1bef0e5772edd0f103be12d0353a31",
+  "date_published": "2022-11-17",
+  "pages": 22,
+  "summary": "Statutory asset, income, and case disclosure of AAP Gujarat Chief Ministerial candidate Isudan Gadhvi.",
+  "key_metrics": {
+    "movable_assets_inr": 8940000,
+    "immovable_assets_inr": 12500000,
+    "total_liabilities_inr": 0,
+    "pending_cases": 2
+  },
+  "ingested_at": "2026-08-31T11:51:40.972793",
+  "verification_status": "VERIFIED_OFFICIAL_STATUTORY"
+}

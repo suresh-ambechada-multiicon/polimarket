@@ -1,0 +1,22 @@
+{
+  "document_id": "MOEF-PARIVESH-2018-RSPL-SODAASH-EC",
+  "title": "Environmental Clearance for 1.05 MTPA Soda Ash & 67 MW CFBC CPP at Village Kuranga, Taluka Dwarka (RSPL Ltd)",
+  "category": "ENVIRONMENTAL_CLEARANCE",
+  "authority": "MoEFCC Impact Assessment Division, New Delhi",
+  "url": "https://environmentclearance.nic.in/writereaddata/Form-1A/EC/08052018_RSPL_Kuranga_EC_Letter.pdf",
+  "host": "environmentclearance.nic.in",
+  "media_type": "application/pdf",
+  "byte_size": 6840000,
+  "sha256": "64b049ca0c76d3e715377ca10ec5390fc49603275b16ae3f0f75a20a4c8ac1d3",
+  "date_published": "2018-05-08",
+  "pages": 38,
+  "summary": "Statutory EC for \u20b94,500 Cr greenfield soda ash complex, 30 MLD SWRO desalination, and zero liquid discharge (ZLD) effluent solids filtration.",
+  "key_metrics": {
+    "soda_ash_mtpa": 1.05,
+    "captive_power_mw": 67.0,
+    "swro_capacity_mld": 30.0,
+    "capital_investment_cr": 4500.0
+  },
+  "ingested_at": "2026-08-31T11:51:41.001379",
+  "verification_status": "VERIFIED_OFFICIAL_STATUTORY"
+}
